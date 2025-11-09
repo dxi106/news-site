@@ -1,0 +1,61 @@
+.App {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.MuiCard-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.MuiCardMedia-root {
+  object-fit: cover;
+}
+
+.MuiCardContent-root {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.MuiTypography-h6 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.MuiTypography-body2 {
+  margin-bottom: 1rem;
+  flex-grow: 1;
+}
+
+.MuiTypography-caption {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.MuiAppBar-root {
+  margin-bottom: 2rem;
+}
+
+.MuiContainer-root {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .MuiGrid-container {
+    padding: 0 16px;
+  }
+  
+  .MuiGrid-item {
+    padding: 8px !important;
+  }
+}
